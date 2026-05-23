@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hey there! 👋
 
-<!--
-**matupom18/matupom18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Matupom**, an AI Engineer & Solution Architect based in Bangkok, Thailand.
 
-Here are some ideas to get you started:
+I design, fine-tune, and build intelligent AI systems that can see, reason, and act. If a complex workflow can be automated or an LLM can be optimized to think better, chances are I'm already building it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main tech stack is python, langgraph, langchain, fastapi, and pytorch. When it comes to vision, I rely on yolov11 and strands to bring state-of-the-art models into real-time production. 
+
+I architect scalable microservices and deploy them seamlessly across AWS, Azure, and GCP. Whether it's crafting a multi-agent system that writes its own SQL or training a low-latency vehicle detection pipeline, I make sure it hits production with maximum impact.
+
+---
+
+### Fun Facts:
+
+*  Hardcore gamer at heart—usually found clicking heads in Valorant, getting punished in Soulslike games, or breaking loops in Roguelikes.
+*  Huge fan of Wuxia, Xianxia, and action Manhua/Manhwa (always down for a good cultivation story).
+*  I casually monitor crypto charts while waiting for my model training to finish.
+*  Powered by 100% pure motivation and late-night coding sessions.
