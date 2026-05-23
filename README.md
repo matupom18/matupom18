@@ -1,6 +1,6 @@
 ## Hey there! 👋
 
-I'm **Matupom**, an AI Engineer & Solution Architect based in Bangkok, Thailand.
+I'm **Matupom**, an AI Engineer based in Bangkok, Thailand.
 
 I design, fine-tune, and build intelligent AI systems that can see, reason, and act. If a complex workflow can be automated or an LLM can be optimized to think better, chances are I'm already building it.
 
