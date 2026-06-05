@@ -6,7 +6,7 @@ I design, fine-tune, and build intelligent AI systems that can see, reason, and 
 
 My main tech stack is python, langgraph, langchain, fastapi, and pytorch. When it comes to vision, I rely on yolov11 and strands to bring state-of-the-art models into real-time production. 
 
-I architect scalable microservices and deploy them seamlessly across AWS, Azure, and GCP. Whether it's crafting a multi-agent system that writes its own SQL or training a low-latency vehicle detection pipeline, I make sure it hits production with maximum impact.
+I architect scalable microservices and deploy them seamlessly across AWS, Azure, and GCP. Whether it's crafting a multi-agent system, I make sure it hits production with maximum impact.
 
 ---
 
